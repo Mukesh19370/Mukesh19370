@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋, I'm Mukesh Gupta</h1>
 
 <h3 align="center">
-  MERN Stack Developer | B.Tech CSE Student | Tech Enthusiast
+  MERN Stack Developer | Diploma IT | B.Tech CSE Student
 </h3>
 
 <!-- Animated Typing Text -->
