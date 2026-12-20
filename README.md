@@ -82,9 +82,7 @@
 ### 🌐 Live Project
 
 [![Pokemon Website](https://img.shields.io/badge/Pokemon_Website-Live_Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://pokemone-website.netlify.app/)
-
-Experience the CareerHub Job Portal live:
-🔗 [Visit CareerHub Job Portal](https://careerhub-jobportal-website.onrender.com/)
+[![CareerHub Job Portal](https://img.shields.io/badge/CAREERHUB_JOB_PORTAL-LIVE_DEMO-00C853?style=for-the-badge&logo=django&logoColor=white)](https://careerhub-jobportal-website.onrender.com/)
 
 ---
 
