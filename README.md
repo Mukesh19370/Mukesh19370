@@ -75,13 +75,16 @@
 |---------|-----------------|
 | ⚡ Pokemon Website | React.js, REST API |
 | 🎓 Student Management System | React, Node.js, MongoDB |
-| 💼 Job Portal | React.js, Bootstrap |
+| 💼 CareerHub Job Portal | HTML, CSS, JavaScript, Python, Django, SQLite |
 | 🛒 E-commerce Website | React.js, JavaScript |
 | 🌿 Crop Disease Detection | Python, Flask, Machine Learning |
 
 ### 🌐 Live Project
 
 [![Pokemon Website](https://img.shields.io/badge/Pokemon_Website-Live_Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://pokemone-website.netlify.app/)
+
+Experience the CareerHub Job Portal live:
+🔗 [Visit CareerHub Job Portal](https://careerhub-jobportal-website.onrender.com/)
 
 ---
 
