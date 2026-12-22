@@ -73,6 +73,7 @@
 
 | Project | Technology Stack |
 |---------|-----------------|
+|Personal Portfolio Website | HTML, CSS, JavaScript, React.js, Vite, React Icons |
 | ⚡ Pokemon Website | React.js, REST API |
 | 🎓 Student Management System | React, Node.js, MongoDB |
 | 💼 CareerHub Job Portal | HTML, CSS, JavaScript, Python, Django, SQLite |
@@ -83,6 +84,7 @@
 
 [![Pokemon Website](https://img.shields.io/badge/Pokemon_Website-Live_Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://pokemone-website.netlify.app/)
 [![CareerHub Job Portal](https://img.shields.io/badge/CAREERHUB_JOB_PORTAL-LIVE_DEMO-00C853?style=for-the-badge&logo=django&logoColor=white)](https://careerhub-jobportal-website.onrender.com/)
+[![Personal Portfolio](https://img.shields.io/badge/PERSONAL_PORTFOLIO-LIVE_DEMO-00C853?style=for-the-badge&logo=react&logoColor=white)](https://meek-ganache-7ec64e.netlify.app/)
 
 ---
 
